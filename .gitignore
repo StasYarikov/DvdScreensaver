@@ -1,0 +1,32 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+cmake-build-*/
+
+# IDE files
+.idea/
+.vscode/
+*.user
+*.suo
+.vs/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
